@@ -1,9 +1,30 @@
-# TravelCost — O Concierge Moderno ✈️🏦
+# TravelCost — Modern Travel Concierge
 
-Este é o **TravelCost**, um aplicativo web mobile-first projetado para o planejamento e controle total de custos de viagens com integração Supabase.
+**TravelCost** is a mobile-first web application designed for planning and tracking travel budgets and expenses with Supabase integration and a Material 3 UI.
 
-## 🚀 Funcionalidades Principais
-- Dashboard Inteligente
-- Gestão de Viagens & Despesas
-- Integração Supabase (Auth & DB)
-- Modo Offline e Gráficos
+## Key Features
+
+- Smart travel budget dashboard
+- Trip and expense management
+- Supabase integration (authentication & database)
+- Offline support and interactive charts
+
+## Project Structure
+
+- `index.html` — Application entry point
+- `index.css` — Styling and responsive layout
+- `app.js` — Core application logic
+- `charts.js` — Expense visualizations
+- `data.js` — Data handling and Supabase integration
+
+## Quick Start
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/deusbr/travel-cost-supabase-emerson.git
+   ```
+2. Open `index.html` in a modern browser or serve the directory with a local static server.
+
+## Author
+
+Emerson Almeida ([@deusbr](https://github.com/deusbr))
